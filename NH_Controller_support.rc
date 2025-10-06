@@ -1,0 +1,8 @@
+#include "resource.h"
+IDI_APP_ICON           ICON    "controller_icon.ico"
+IDB_SELECTOR           RCDATA  "Keyboard_Selector.png"
+IDB_BACKGROUND         RCDATA  "Keyboard_Back.png"
+IDB_CONTROLS_OVERLAY   RCDATA  "Controls_Layout.png"
+IDB_BACKGROUND_CAPS    RCDATA  "Keyboard_Back_Capslock.png"
+
+IDR_SDL2_DLL            RCDATA  "SDL2.dll"
